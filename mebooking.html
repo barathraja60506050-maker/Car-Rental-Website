@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>CarRental</h2>
+    </nav>
+</header>
+
+
+<div class="booking-wrapper">
+
+
+    <div class="left-panel">
+        <img src="cars image/eritiga.jpg" class="car-img">
+
+        <h2>Maruthi Eritiga<span class="rating">⭐ 4.1</span></h2>
+
+        <p>Fuel: Diesal</p>
+        <p>Gear: Manual</p>
+        <p>Mileage: 18 km/l</p>
+        <p>Seating: 7</p>
+
+        <h3 class="price">₹2500 / day</h3>
+
+        <div class="terms">
+            <h3>Terms & Conditions</h3>
+            <ul>
+                <li>Inspect the car before taking delivery</li>
+                <li>Report existing damage before rental</li>
+                <li>Car checked again during return</li>
+                <li>Customer pays for new damages</li>
+            </ul>
+        </div>
+    </div>
+
+  
+    <div class="form-panel">
+        <h2>Renter Details</h2>
+
+        <form action="#confirmation">
+            <input type="text" placeholder="Full Name" required>
+            <input type="tel" placeholder="Mobile Number" required>
+
+            <label>Pickup Date</label>
+            <input type="date" required>
+
+            <label>Return Date</label>
+            <input type="date" required>
+
+            <label>ID Proof</label>
+            <select required>
+                <option value="">Select ID</option>
+                <option>Aadhar</option>
+                <option>Driving License</option>
+                <option>Passport</option>
+            </select>
+
+            <input type="text" placeholder="ID Number" required>
+            <input type="file" required>
+            <textarea placeholder="Address" required></textarea>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </div>
+
+</div>
+
+
+<div id="confirmation" class="confirmation">
+    <div class="confirm-box">
+        <h2>Booking Confirmed ✅</h2>
+        <p>Your booking has been submitted successfully.</p>
+
+        <a href="index.html" class="home-btn">Back to Home</a>
+    </div>
+</div>
+
+
+</body>
+</html>

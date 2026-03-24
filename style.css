@@ -1,0 +1,570 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #efe7e7;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+   
+}
+.nav-bar{
+    display: flex;
+}
+
+nav ul {
+    list-style:none;
+    display:flex;
+    gap: 20px;
+    font-size: 20px;
+}
+nav ul li{
+    margin-left: 30px;
+}
+
+
+.login-button  {
+    background: white;
+    color: black;
+    font-size: 17px;
+    border: 2px solid white;
+    padding: 12px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+
+
+.signup-button{
+  
+    font-size: 17px;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.search-bar {
+    padding: 15px 10px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+    outline: none;
+    width: 350px;
+    background: white;
+    font-size: 18px;
+
+    transition: all 0.3s ease;
+}
+
+
+.search-bar:focus {
+    width: 370px;             
+    border-color: #ff6600;
+    box-shadow: 0 0 8px rgba(255,102,0,0.5);
+}
+.search-bar:hover {
+    border-color: #ff6600;
+}
+
+
+.cars {
+    padding: 40px;
+    text-align:start;
+}
+
+.car-card {
+    display: inline-block;
+    border: 10px solid gray;
+    padding: 20px;
+    margin: 20px;
+}
+
+
+.car-container {
+    display: flex;
+    justify-content:flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.car-card {
+    width: 300px;
+    height: 410px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding:25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: left;
+    background-color:white(237, 236, 233);
+}
+
+
+.car-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+}
+
+.rating {
+    background: gold;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+   
+}
+.rating-num {
+    color: black; 
+}
+.car-card h3 {
+    margin: 0;
+}
+
+.price {
+
+    font-weight: bold;
+    color: green;
+}
+
+
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+nav ul li a:hover {
+    color: rgb(241, 8, 8);
+   
+}
+
+
+.carspage{
+    text-align: center;
+    background:black;
+    font-size: xx-large;
+    color:white;
+    padding: 0.001%;
+    
+  
+    
+}
+
+.h-home {
+    background-color: #aaa;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("cars image/home.jpg");
+    background-size:75% 100% ;
+    background-position: right;  
+    background-repeat: no-repeat;
+    width: 1680px;
+    height:800px;
+    padding-top: 80px;
+   
+}
+.h-home p{
+    font-size:80px;
+    color:black;
+    margin-top:5px;
+}
+.h-home h6{
+   font-family: 'Times New Roman', Times, serif;
+    font-size: 80px;
+    margin-top: 10px;
+   color: orange;
+}
+
+  
+
+
+.a-contant{
+    background-color: black;
+    color:white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+
+.contact-container {
+    width: 500px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color:darkorange;
+}
+
+
+
+
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #efe7e7;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+
+.auth-buttons{
+    display: flex;
+    gap: 10px;
+    
+}
+
+.login-button{
+    background: white;
+    border: 1px solid black;
+    padding: 12px 20px;
+     text-decoration-line: none;
+    
+}
+.login-button:hover{
+    background-color: #333;
+    color: #fef8f8;
+}
+
+.signup-button{
+    background: orange;
+    color: white;
+    padding: 12px 20px;
+     text-decoration-line: none;
+}
+.signup-button:hover{
+    background: darkorange;
+}
+
+
+.auth-page{
+    background: url("cars image/loginbackground.jpg") no-repeat center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+
+.auth-container{
+    width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    color: white;
+
+    animation: fadeSlide 0.8s ease;
+}
+
+.auth-container h2{
+    text-align: center;
+}
+
+.auth-container form{
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-container input{
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.auth-container input:focus{
+    outline: none;
+    box-shadow: 0 0 6px white;
+}
+
+.auth-container button{
+    padding: 10px;
+    margin-top: 10px;
+    background: orange;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.auth-container button:hover{
+    background: darkorange;
+}
+
+
+.switch{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.switch a{
+    color: yellow;
+    text-decoration: none;
+}
+
+
+@keyframes fadeSlide{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.car-booking-card{
+    width: 650px;
+    margin: 40px auto;
+    background: #eee;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.car-img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.title-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.rating{
+    background: gold;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.price{
+    color: green;
+}
+
+
+
+.book-btn{
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 17px;
+    text-decoration: none;
+
+    display: block;        
+    width: fit-content;   
+    margin: 15px auto 0;   
+}
+.book-btn:hover{
+    display: flex;
+    transform: scale(1.1);
+}
+
+
+
+
+
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    margin: 0;
+}
+
+
+.booking-wrapper {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 14px;
+    display: flex;
+    gap: 40px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+.left-panel {
+    width: 40%;
+}
+
+.car-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.rating {
+    background: gold;
+    padding: 3px 10px;
+    border-radius: 6px;
+  
+    
+}
+
+.price {
+    color: green;
+}
+
+
+.terms {
+    margin-top: 20px;
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+.form-panel {
+    width: 60%;
+}
+
+.form-panel input,
+.form-panel select,
+.form-panel textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.form-panel button {
+    display: block;
+    margin: 20px auto 0 auto;
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+}
+
+
+.confirmation {
+    display: none;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#confirmation:target {
+    display: flex;
+}
+
+.confirm-box {
+    background: #dfffdc;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: blue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
